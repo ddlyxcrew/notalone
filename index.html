@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>notalone.now</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container" id="step-1">
+    <h1>Что ты сейчас чувствуешь?</h1>
+
+    <div class="buttons">
+      <button data-feel="emptiness">Пустоту</button>
+      <button data-feel="anxiety">Тревогу</button>
+      <button data-feel="speed">Слишком быстро</button>
+      <button data-feel="strangeness">Странность мира</button>
+      <button data-feel="nostalgia">Ностальгию</button>
+    </div>
+
+    <button id="hidden-btn">Я чувствую что-то другое</button>
+
+    <p id="presence"></p>
+    <p id="last-seen"></p>
+  </div>
+
+  <div class="container hidden" id="step-2">
+    <h1></h1>
+    <p class="count" id="count"></p>
+    <p class="text" id="text"></p>
+    <button id="share-btn">Поделиться</button>
+    <p id="signature">notalone.now</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
